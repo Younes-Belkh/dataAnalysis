@@ -22,8 +22,8 @@ def visualize():
     # ------------------------------------------------------------------
     BASE_DIR = Path(__file__).resolve().parent.parent
     CSV_PATH = BASE_DIR / "results" / "PYproperties.csv"
-    ARTIFACT_PATH = BASE_DIR / "outputs" / "model_results.joblib"
-    CHART_DIR = BASE_DIR / "outputs" / "charts"
+    ARTIFACT_PATH = BASE_DIR / "analysis_results" / "model_results.joblib"
+    CHART_DIR = BASE_DIR / "analysis_results" / "charts"
     CHART_DIR.mkdir(parents=True, exist_ok=True)
 
     DPI = 300

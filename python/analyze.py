@@ -160,7 +160,7 @@ def analyze():
     # ------------------------------------------------------------------
     # 9. Save artifacts for Stage 4 (visualize.py)
     # ------------------------------------------------------------------
-    OUTPUT_DIR = Path(__file__).resolve().parent.parent / "outputs"
+    OUTPUT_DIR = Path(__file__).resolve().parent.parent / "analysis_results"
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     artifact_path = OUTPUT_DIR / "model_results.joblib"
 
